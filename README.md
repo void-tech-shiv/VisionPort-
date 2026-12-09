@@ -37,3 +37,11 @@ Then open `http://127.0.0.1:8000/docs` in your browser.
 
 - Pretrained on COCO, not on Indian traffic.
 - No auto-rickshaw class.
+
+## Sessions 17–18 — IDD Faster R-CNN training
+
+New training pipeline: real IDD Pascal VOC XML matching, PyTorch Dataset and DataLoader, Faster R-CNN ResNet-50 FPN, SGD momentum, Autograd, validation visualisation and checkpointing. Existing YOLO gateway remains available.
+
+See [Session 17–18 instructions](docs/session_17_18.md). The real IDD dataset is required; existing synthetic COCO images are not a substitute.
+
+Run dataset tests: `python -m unittest discover -s tests -v`.

@@ -1,14 +1,15 @@
-﻿.venv/
+.venv/
 __pycache__/
 *.pyc
 .idea/
 *.pt
+*.pth
 *.onnx
 *.engine
 *.plan
 runs/
 failures/
-# data/*
-# !data/.gitkeep
 models/*
 !models/.gitkeep
+data/idd_voc/
+idd-detection.zip
