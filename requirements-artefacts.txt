@@ -1,0 +1,6 @@
+# Install in the existing CUDA-compatible PyTorch/Ultralytics environment.
+onnx
+onnxruntime
+onnxslim
+pyyaml
+# TensorRT 10.x is installed separately for the target NVIDIA CUDA environment.

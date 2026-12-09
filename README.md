@@ -45,3 +45,7 @@ New training pipeline: real IDD Pascal VOC XML matching, PyTorch Dataset and Dat
 See [Session 17–18 instructions](docs/session_17_18.md). The real IDD dataset is required; existing synthetic COCO images are not a substitute.
 
 Run dataset tests: `python -m unittest discover -s tests -v`.
+
+## Sessions 6–14 — YOLO model artefact lifecycle
+
+[Classroom instructions](docs/artefact_lifecycle.md): audit, checkpoint inspection, ONNX export/validation, TensorRT FP32/FP16 builder, INT8 calibration and held-out precision comparison. Source implemented; GPU results must be generated on the target device with real data.
